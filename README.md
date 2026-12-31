@@ -8,7 +8,7 @@ ACT trains action judgment with verifiable rewards as a warm-up before imitation
 
 Weize Liu¹, Minghui Liu¹, Sy-Tuyen Ho¹, Yongkyun Lee<sup>∀</sup>, Andrew Adams Schoen<sup>∀</sup>, Souradip Chakraborty¹, Xiyao Wang¹‡, Furong Huang<sup>1,∀,‡</sup>
 
-¹ University of Maryland, College Park · <sup>∀</sup> All Purpose AI · ‡ Equal advising
+¹ University of Maryland, College Park · <sup>∀</sup> [All Purpose AI](https://allpurpose.com/) · ‡ Equal advising
 
 ## Local preview
 
